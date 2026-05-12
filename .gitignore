@@ -1,0 +1,15 @@
+# venv
+melc-env/
+
+# OS
+.DS_Store
+
+# regeneratable analysis outputs
+figures/
+data/*.parquet
+data/*.jsonl
+data/year_distribution.png
+
+# python
+__pycache__/
+*.pyc

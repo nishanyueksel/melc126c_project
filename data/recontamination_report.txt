@@ -1,0 +1,279 @@
+RECONTAMINATION REPORT
+======================================================================
+
+--- gokturk ---
+input:  data/gokturk_works_filtered.jsonl
+output: data/gokturk_clean_v2.jsonl
+kept 178 / 674 (26.4%)
+
+papers per period:
+  pre-2000      total=   49  kept=    1  dropped=   48
+  2000-2009     total=   71  kept=   11  dropped=   60
+  2010-2017     total=  198  kept=   52  dropped=  146
+  2018-2026     total=  353  kept=  111  dropped=  242
+  no_year       total=    3  kept=    3  dropped=    0
+
+drop-reason counts (a paper may have multiple reasons):
+    415  lang
+    291  turkish_func
+    125  no_topic_anchor
+     30  gokturk_author_collision
+      7  turkish_diacritics
+
+--- uyghur ---
+input:  data/uyghur_works_filtered.jsonl
+output: data/uyghur_clean_v2.jsonl
+kept 1606 / 5646 (28.4%)
+
+papers per period:
+  pre-2000      total=  278  kept=   88  dropped=  190
+  2000-2009     total=  827  kept=  207  dropped=  620
+  2010-2017     total= 2122  kept=  471  dropped= 1651
+  2018-2026     total= 2407  kept=  838  dropped= 1569
+  no_year       total=   12  kept=    2  dropped=   10
+
+drop-reason counts (a paper may have multiple reasons):
+   3806  no_topic_anchor
+   1540  lang
+     84  turkish_func
+     12  osf_spam
+      4  turkish_diacritics
+
+======================================================================
+15 RANDOM DROPPED GOKTURK PAPERS (with reasons)
+======================================================================
+  (2016) Yazıt Bilimci Kimdir? (Who is an Epigraphist?)
+      authors: Cengiz ALYILMAZ
+      venue:   DergiPark (Istanbul University)
+      DROPPED: lang=tr/1.00, turkish_func=15
+      lang=tr/1.00  anchors_hit=2: ['khagan', 'bilge khagan']
+
+  (2003) A new species of Scorzonera L. (Asteraceae) from south Anatolia, Turkey
+      authors: Orhan Ünal, R. Süleyman Göktürk
+      venue:   Botanical Journal of the Linnean Society
+      DROPPED: gokturk_author_collision, no_topic_anchor
+      lang=en/1.00  anchors_hit=1: ['göktürk']
+
+  (2020) Göktürk-1 Uydu Görüntülerinin Pankeskinleştirme Performansının İncelenmesi
+      authors: Ahmet Ünal, Ferruh Yıldız
+      venue:   Geomatik
+      DROPPED: lang=tr/1.00, turkish_func=19
+      lang=tr/1.00  anchors_hit=1: ['göktürk']
+
+  (2025) Türkistan” Adının Kökeni Üzerine Tarihsel Bir Değerlendirme
+      authors: Zahide Ay
+      venue:   Selçuklu Medeniyeti Araştırmaları Dergisi
+      DROPPED: lang=tr/1.00, turkish_func=17
+      lang=tr/1.00  anchors_hit=1: ['göktürk']
+
+  (2019) Türkçede Metaforlar ve Metaforik Anlatımlar
+      authors: Celal Demir, Özge KARAKAŞ YILDIRIM
+      venue:   Afyon Kocatepe Üniversitesi Sosyal Bilimler Dergisi
+      DROPPED: lang=tr/1.00, turkish_func=39
+      lang=tr/1.00  anchors_hit=1: ['göktürk']
+
+  (2017) GÖKTÜRK DÖNEMİ ARKEOLOJİSİ HAKKINDA GENEL BİR DEĞERLENDİRME
+      authors: Ayhan Afşin ÜNAL
+      venue:   The Journal of Turk-Islam World Social Studies
+      DROPPED: lang=und/0.00
+      lang=und/0.00  anchors_hit=1: ['göktürk']
+
+  (2020) Akşit Göktürk: Deneme ile Eleştiri Arasında”
+      authors: MÜNİRE KEVSER BAŞ
+      venue:   AYBU AVESIS
+      DROPPED: lang=und/0.00
+      lang=und/0.00  anchors_hit=1: ['göktürk']
+
+  (1984) Grene on Mechanism and Reductionism: More Than Just a Side Issue
+      authors: Robert N. Brandon
+      venue:   PSA Proceedings of the Biennial Meeting of the Philosophy of Science Association
+      DROPPED: no_topic_anchor
+      lang=en/1.00  anchors_hit=0: []
+
+  (2017) ARAP HARFLİ YAZITLARIN BELGELENMESİNDE KARŞILAŞILAN GÜÇLÜKLER (KOSOVA VE MAKEDONYA ÖZELİNDE)
+      authors: Osman MERT
+      venue:   Turk Dunyasi Dergisi
+      DROPPED: lang=tr/1.00, turkish_func=22, no_topic_anchor
+      lang=tr/1.00  anchors_hit=0: []
+
+  (2003) Promotion of health and physical activity improves the mental health of elderly immigrants: results of a group randomised controlled trial among Turkish immigra
+      authors: Sijmen A. Reijneveld, M H Westhoff, M Hopman-Rock
+      venue:   Journal of Epidemiology & Community Health
+      DROPPED: no_topic_anchor
+      lang=en/1.00  anchors_hit=0: []
+
+  (2010) The Observation of European Travelers on Gumushane and its Surroundings
+      authors: Necmettin Alkan
+      venue:   History Studies
+      DROPPED: lang=tr/1.00, turkish_func=8
+      lang=tr/1.00  anchors_hit=1: ['göktürk']
+
+  (2019) HERALDIC WOMEN IN THE SELJUK-BYZANTINE
+      authors: Fatma İNCE
+      venue:   The journal of academic social science studies/The journal of academic social sc
+      DROPPED: lang=tr/1.00, turkish_func=25
+      lang=tr/1.00  anchors_hit=1: ['göktürk']
+
+  (2020) AKŞEHİR NASRETTİN HOCA MEZARLIĞI’NDAN BEYLİKLER VE OSMANLI DÖNEMİNE AİT MEZAR TAŞI ÖRNEKLERİ
+      authors: Başak Başbay
+      venue:   AKRA KÜLTÜR SANAT VE EDEBİYAT DERGİSİ
+      DROPPED: lang=tr/1.00, turkish_func=15
+      lang=tr/1.00  anchors_hit=1: ['göktürk']
+
+  (2018) The Old Turk, Portre. - The Old Turk, Portrait.
+      authors: Ali Sami
+      venue:   
+      DROPPED: lang=et/0.57, no_topic_anchor
+      lang=et/0.57  anchors_hit=0: []
+
+  (2023) İyi ve Kötü Prens Öyküsü’nde Yer Alan Kültürel Değerler
+      authors: Cansu KARABULUT
+      venue:   Bezgek Journal of Teaching Turkish Language to Foreigners
+      DROPPED: lang=tr/1.00, turkish_func=27
+      lang=tr/1.00  anchors_hit=1: ['göktürk']
+
+======================================================================
+15 RANDOM KEPT GOKTURK PAPERS (verify on-topic)
+======================================================================
+  (None) ORTA ÇAÄž’DA KIRGIZ ANTROPOLOJİSİNDE MEYDANA GELEN DEÄžİÅžİMLER
+      authors: Mustafa Kalkan
+      venue:   RePEc: Research Papers in Economics
+      lang=en/1.00  anchors_hit=1: ['gokturk']
+
+  (2021) The Education of Alevi Religious Specialists and their Manuscripts: Ali Göktürk Dede from Şeyh Hasan Köyü, Turkey
+      authors: Janina Karolewski
+      venue:   
+      lang=en/1.00  anchors_hit=1: ['göktürk']
+
+  (2014) Köl Tigin, Tunyukuk, Bilge Kağan, Ongi, Taryat, Şine Usu Gibi Göktürk Harfli Yazıtlarda "Aykırı Genizleşme (Denazalizasyon)" Örnekleri
+      authors: Ayşegül Sertkaya
+      venue:   Gazi Türkiyat Türkoloji Araştırmaları Dergisi
+      lang=en/1.00  anchors_hit=1: ['göktürk']
+
+  (2025) From Göktürk Runes To Latin Reform: Writing Systems Of The Turkic World And The Quest For A Common Alphabet
+      authors: Rajabov Mahmud Panji o‘g‘li
+      venue:   American Journal Of Philological Sciences
+      lang=en/1.00  anchors_hit=1: ['göktürk']
+
+  (2016) К ВОПРОСУ ОБ ЭТНИЧЕСКОЙ ПРИНАДЛЕЖНОСТИ ОБЩНОСТИ БАЙЫРКУ
+      authors: Bulat R. Zoriktuev
+      venue:   Bulletin of the Kalmyk Institute for Humanities of the Russian Academy of Scienc
+      lang=en/1.00  anchors_hit=3: ['khaganate', 'khagan', 'gokturk']
+
+  (2022) İSLAMİ DÖNEM DEVLET YAPILANMASINDA OĞUZLAR
+      authors: YAHYA BAŞKAN
+      venue:   Cappadocia Journal of History and Social Sciences
+      lang=en/1.00  anchors_hit=3: ['kagan', 'orkhon', 'gokturk']
+
+  (2022) SALUR KAZAN TUTSAK OLUP OĞLU URUZ ÇIKARDIĞI BOY’UN TARİHİ
+      authors: Dursun Can EYÜBOĞLU
+      venue:   DergiPark (Istanbul University)
+      lang=en/1.00  anchors_hit=1: ['gokturk']
+
+  (2025) Towards Orthographic Unity In The Turkic World: Historical Attempts At A Common Written Language And The Contemporary Role Of The 34-Letter Common Turkic Latin 
+      authors: English teacher at the “Nanoshka-Karusel” NTM in Yangihayot district of Tashkent, Uzbekistan, Zaripboyeva Nafosat Maratovna
+      venue:   American Journal Of Philological Sciences
+      lang=en/1.00  anchors_hit=1: ['göktürk']
+
+  (2019) Göktürk Devleti’ni Fetret’e Götüren Sebepler ve Çin’in Kurduğu Askeri Valilikler (Garnizonlar)
+      authors: Volkan Tiryakioğlu
+      venue:   
+      lang=en/1.00  anchors_hit=3: ['kagan', 'göktürk', 'gokturk']
+
+  (2024) GEÇMİŞTEN GÜNÜMÜZE TÜRK EĞİTİM TARİHİNE TOPLU BİR BAKIŞ
+      authors: Necat Birinci
+      venue:   DergiPark (Istanbul University)
+      lang=en/1.00  anchors_hit=1: ['gokturk']
+
+  (2021) Turkish textiles which have been described in paintings of artist Şevket Dağ
+      authors: Ahmet Aytaç
+      venue:   Universum Humanitarium
+      lang=en/1.00  anchors_hit=1: ['gokturk']
+
+  (2026) Test Facility Design for Detonation Characterization Through Curved Rectangular Channels; A Critique of Cost-Benefit Analysis and the Case for Positional Analys
+      authors: Connor Green
+      venue:   Libra
+      lang=en/1.00  anchors_hit=1: ['gokturk']
+
+  (2017) Books on Ethics as Instructive Texts and an Unknown Copy of Ahmed Mürşidî Efendi's Book on Ethics
+      authors: Müzahir Kılıç
+      venue:   Sociology and Anthropology
+      lang=en/1.00  anchors_hit=1: ['göktürk']
+
+  (2022) The History of Salur Kazan&amp;#039;in Evi Yagmalandigi Boy
+      authors: Dursun Can EYÜBOĞLU
+      venue:   DergiPark (Istanbul University)
+      lang=en/1.00  anchors_hit=2: ['kagan', 'gokturk']
+
+  (2021) INTEGRATING DIFFERENT STABILITY MODELS TO INVESTIGATE HIGH YIELDING SAFFLOWER (Charthamus tinctorius L.) GENOTYPES
+      authors: Hasan Koç
+      venue:   Turkish Journal Of Field Crops
+      lang=en/1.00  anchors_hit=1: ['göktürk']
+
+======================================================================
+10 RANDOM DROPPED UYGHUR PAPERS (verify spam)
+======================================================================
+  (2014) Validation of 58 autosomal individual identification SNPs in three Chinese populations
+      authors: Yi‐Liang Wei, Cui-Jiao Qin, Hai-Bo Liu
+      venue:   Croatian Medical Journal
+      DROPPED: no_topic_anchor
+      lang=en/1.00  anchors_hit=0: []
+
+  (2021) A hidden treasure: the importance of Markus Nummi’s Kiinalainen puutarha in the face of current events in the Uyghur region
+      authors: Martyna Kokotkiewicz
+      venue:   Monde chinois
+      DROPPED: lang=fr/1.00, no_topic_anchor
+      lang=fr/1.00  anchors_hit=0: []
+
+  (2003) Pharmacognostical Identification of Nymphaca Candida Presl in Uigur
+      authors: Sheng Ping
+      venue:   Chinese Journal of Ethnomedicine and Ethnopharmacy
+      DROPPED: no_topic_anchor
+      lang=en/1.00  anchors_hit=0: []
+
+  (2011) Contrast Yusuf's Literary Theory with Confucius
+      authors: Zheng Yi
+      venue:   Journal of Hunan Industry Polytechnic
+      DROPPED: no_topic_anchor
+      lang=en/1.00  anchors_hit=0: []
+
+  (2013) The Vine Basket by Josanne La Valley (review)
+      authors: Elizabeth Bush
+      venue:   Bulletin of the Center for Children's Books./Bulletin of the Center for Children
+      DROPPED: no_topic_anchor
+      lang=en/1.00  anchors_hit=0: []
+
+  (2010) Comparison of the anti-inflammatory and anti-nociceptive effects of three medicinal plants known as “Snow Lotus” herb in traditional Uighur and Tibetan medicine
+      authors: Tao Yi, Zhongzhen Zhao, Zhi‐Ling Yu
+      venue:   Journal of Ethnopharmacology
+      DROPPED: lang=und/0.00, no_topic_anchor
+      lang=und/0.00  anchors_hit=0: []
+
+  (2020) Cydonia oblonga Mill. (Rosaceae)
+      authors: Shahid Akbar
+      venue:   
+      DROPPED: lang=und/0.00, no_topic_anchor
+      lang=und/0.00  anchors_hit=0: []
+
+  (2019) يۈرەك، قان-تومۇر كېسەللىكلىرى ۋە ئۇنى ئۇيغۇر تېبابىتى بويىچە داۋالاش (I)
+      authors: Muttalip Ali Haji Emchi
+      venue:   Zenodo (CERN European Organization for Nuclear Research)
+      DROPPED: no_topic_anchor
+      lang=en/1.00  anchors_hit=0: []
+
+  (2019) Uyghur short-text classification based on reliable sub-word morphology
+      authors: Sardar Parhat, Mijit Ablimit, Askar Hamdulla
+      venue:   International Journal of Reasoning-based Intelligent Systems
+      DROPPED: no_topic_anchor
+      lang=en/1.00  anchors_hit=0: []
+
+  (2022) A Cross-Lingual Sentence Similarity Calculation Method With Multifeature Fusion
+      authors: Lingxin Wang, Shengquan Liu, Longye Qiao
+      venue:   IEEE Access
+      DROPPED: no_topic_anchor
+      lang=en/1.00  anchors_hit=0: []
+
+======================================================================
+VIABILITY CHECK
+======================================================================
+✓ Göktürk 2018-2026 has 111 papers (≥ 80 threshold).

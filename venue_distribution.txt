@@ -1,0 +1,49 @@
+========================================================================
+GÖKTÜRK — top 20 venues
+  papers with venue: 159/178 (89.3%); unique venues: 95
+========================================================================
+    22  13.8%  DergiPark (Istanbul University)
+     7   4.4%  International Journal Of Turkish Literature Culture Education
+     7   4.4%  Zenodo (CERN European Organization for Nuclear Research)
+     3   1.9%  Art-Sanat
+     3   1.9%  Journal of Old Turkic Studies
+     3   1.9%  ZEITSCHRIFT FÜR DIE WELT DER TÜRKEN / JOURNAL OF WORLD OF TURKS
+     3   1.9%  American Journal Of Philological Sciences
+     3   1.9%  Central Asiatic Journal
+     3   1.9%  The journal of academic social science studies/The journal of academic social science
+     3   1.9%  Cancer Research
+     3   1.9%  Türkiyat Uygulama ve Araştırma Merkezi
+     3   1.9%  RePEc: Research Papers in Economics
+     3   1.9%  The German Quarterly
+     3   1.9%  German Studies Review
+     2   1.3%  Modern Türklük Araştırmaları Dergisi/Journal of Modern Turkish Studies
+     2   1.3%  Open MIND
+     2   1.3%  Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Dergisi
+     2   1.3%  Screen
+     2   1.3%  Turkish Journal Of Field Crops
+     2   1.3%  Journal of Applied Remote Sensing
+
+========================================================================
+UYGHUR — top 20 venues
+  papers with venue: 1386/1606 (86.3%); unique venues: 697
+========================================================================
+    51   3.7%  Acta Orientalia
+    49   3.5%  DergiPark (Istanbul University)
+    37   2.7%  Institutional Repositories DataBase (IRDB)
+    27   1.9%  Journal of Old Turkic Studies
+    21   1.5%  Written Monuments of the Orient
+    20   1.4%  DOAJ (DOAJ: Directory of Open Access Journals)
+    20   1.4%  Dunhuang Research
+    15   1.1%  Türk Dili ve Edebiyatı Dergisi / Journal of Turkish Language and Literature
+    15   1.1%  The Journal of Asian Studies
+    15   1.1%  PubMed
+    14   1.0%  Oxford University Press eBooks
+    14   1.0%  Türkiyat Mecmuası / Journal of Turkology
+    14   1.0%  Shinjang dashösi ilmiy jurnili
+    13   0.9%  Central Asian Survey
+    12   0.9%  China review international
+    10   0.7%  Turkic Languages
+    10   0.7%  Palgrave Macmillan US eBooks
+     9   0.6%  Turkic Studies Journal
+     9   0.6%  Cambridge University Press eBooks
+     8   0.6%  Religions
